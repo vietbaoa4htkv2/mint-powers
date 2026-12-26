@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Paste a Solana mint and see who can still mint, freeze, move or tax the token.">
+<title>mint-powers: who still controls this Solana token?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Who still controls this token?</h1>
+  <p>Paste a Solana mint. You get every power that somebody still holds over it, grouped by holder.</p>
+  <form id="form">
+    <label for="mint">Mint</label>
+    <div class="row">
+      <input id="mint" autocomplete="off" spellcheck="false" required>
+      <button>Check</button>
+    </div>
+    <details>
+      <summary>Use your own RPC</summary>
+      <label for="rpc">RPC URL (never saved)</label>
+      <input id="rpc" type="url" autocomplete="off" placeholder="https://">
+    </details>
+  </form>
+  <p class="examples">Try
+    <button type="button" data-mint="2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo">PYUSD</button>
+    <button type="button" data-mint="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC</button>
+    <button type="button" data-mint="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK</button>
+  </p>
+  <section id="out" aria-live="polite"></section>
+  <footer>Read-only: no wallet, no signing. It reads the mint only, not liquidity or how tokens are spread.
+    <a href="https://github.com/vietbaoa4htkv2/mint-powers">Source and limits</a></footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

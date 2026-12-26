@@ -1,0 +1,10 @@
+{
+  "name": "mint-powers",
+  "version": "0.1.0",
+  "description": "Read-only check of who can still mint, freeze, move or tax a Solana token.",
+  "type": "module",
+  "bin": { "mint-powers": "cli.mjs" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
